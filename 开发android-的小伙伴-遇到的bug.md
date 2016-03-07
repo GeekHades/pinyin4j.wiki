@@ -12,6 +12,7 @@
  	}
 
 修改成：
+
     packagingOptions {
         exclude 'META-INF/services/javax.annotation.processing.Processor'
         exclude 'META-INF/maven/com.belerweb/pinyin4j/pom.properties'
@@ -19,5 +20,4 @@
     }
 
 问题解决！
-
 
